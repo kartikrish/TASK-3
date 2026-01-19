@@ -1,9 +1,4 @@
-Below is the **complete, overall README.md** for the **easy / beginner-friendly Student Result Processing System**.
-You can **directly copy-paste** this into a `README.md` file for your project submission.
 
----
-
-# Student Result Processing System (Java)
 
 ## 📘 Introduction
 
